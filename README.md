@@ -1,16 +1,15 @@
-<svg width="850" height="220" viewBox="0 0 850 220" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style>
-      .bg { fill: #000000; }
-      .name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
-      .role { font-family: "SF Mono", "Fira Code", monospace; font-size: 20px; fill: #ffffff; text-anchor: middle; letter-spacing: 2px; }
-    </style>
-  </defs>
+<p align="center">
+  <img src="./header.svg" alt="Banner Profilo" width="100%" />
+</p>
 
-  <!-- Sfondo nero -->
-  <rect class="bg" width="850" height="220" rx="10" />
-
-  <!-- Testi -->
-  <text x="425" y="105" class="name">Tommaso Massari</text>
-  <text x="425" y="145" class="role">HPC Engineering Student</text>
-</svg>
+<p align="center">
+  <a href="https://www.linkedin.com/in/TUO_LINKEDIN/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:TUA_EMAIL">
+    <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <a href="https://github.com/TUO_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+</p>
